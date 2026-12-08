@@ -38,3 +38,6 @@ file/
 tools/tpch-dbgen.tar.gz
 tools/tpch-dbgen-master/dbgen
 tools/tpch-dbgen-master/*.o
+
+# final deliverable kept at the repo root for emailing
+/BDT_*.pdf
