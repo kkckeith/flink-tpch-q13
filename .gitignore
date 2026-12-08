@@ -41,3 +41,7 @@ tools/tpch-dbgen-master/*.o
 
 # final deliverable kept at the repo root for emailing
 /BDT_*.pdf
+
+# personal signature images (never publish)
+report/sig_cropped.png
+report/签名.jpg
