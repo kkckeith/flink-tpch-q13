@@ -1,0 +1,10 @@
+parallelism=4
+events_deltas=459966
+snapshots=0
+wall_ms=255
+throughput_delta_per_sec=1803788.24
+latency_avg_ms=2.222
+latency_min_ms=0
+latency_max_ms=16
+wall_clock_ms=3566
+rep=3

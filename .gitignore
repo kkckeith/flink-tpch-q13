@@ -1,0 +1,40 @@
+# generated data (1.4 GB, rebuild with docs/gen_data.sh)
+data/
+*.tbl
+update-log.csv
+
+# build output
+code/flink-q13/target/
+*.jar
+!code/flink-q13/pom.xml
+
+# raw per-delta logs (regenerable, ~8 MB each)
+experiments/checkpoints/*.csv
+!experiments/checkpoints/flink-seq*.csv
+!experiments/checkpoints/mysql-seq*.csv
+
+# report build artefacts (the signed PDF and meeting record stay out of the repo)
+report/preview/
+report/archive/
+report/sig_extract/
+report/*.docx
+report/*.pdf
+
+# submission bundle
+submission/
+*.zip
+
+# editor / OS
+.workbuddy/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# third-party course materials and prebuilt generator binaries
+file/
+tools/tpch-dbgen.tar.gz
+tools/tpch-dbgen-master/dbgen
+tools/tpch-dbgen-master/*.o

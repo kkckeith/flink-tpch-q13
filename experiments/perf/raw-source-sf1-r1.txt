@@ -1,0 +1,4 @@
+mode=source
+events=2400000
+window_ms=1713
+events_per_sec=1401050.79
