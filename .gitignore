@@ -13,12 +13,8 @@ experiments/checkpoints/*.csv
 !experiments/checkpoints/flink-seq*.csv
 !experiments/checkpoints/mysql-seq*.csv
 
-# report build artefacts (the signed PDF and meeting record stay out of the repo)
-report/preview/
-report/archive/
-report/sig_extract/
-report/*.docx
-report/*.pdf
+# the written report and the minutes are submitted separately, never published
+report/
 
 # submission bundle
 submission/
@@ -41,7 +37,3 @@ tools/tpch-dbgen-master/*.o
 
 # final deliverable kept at the repo root for emailing
 /BDT_*.pdf
-
-# personal signature images (never publish)
-report/sig_cropped.png
-report/签名.jpg

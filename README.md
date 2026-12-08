@@ -55,12 +55,11 @@ experiments/
   perf/                 raw metrics, summaries, charts, analysis
   checkpoints/          per-checkpoint histograms and comparison summary
   run-log.md            chronological log, including failed attempts
-report/
-  final-report.md       report source
-  figs/                 figures used in the report
-  build_report.py       Markdown -> DOCX renderer
-  build_appendix.py     signed meeting record -> appendix
 ```
+
+The written report and the signed meeting minutes are submitted separately and are
+deliberately not part of this repository; only the code, the runbook and the
+experimental records are published.
 
 ## Quick start
 
